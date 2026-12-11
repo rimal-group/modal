@@ -8,7 +8,7 @@
     "dependencies": {
         "@inertiaui/docs-theme": "github:inertiaui/docs-theme#main",
         "vitepress": "^1.6.4",
-        "vitepress-plugin-llms": "^1.13.3",
+        "vitepress-plugin-llms": "^1.15.0",
         "vue": "^3.5.0"
     }
 }
